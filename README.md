@@ -1,4 +1,4 @@
-# WindStormLossCH: a winter windstorm loss model for Switzerland
+# WindStormLossCH: a simple winter windstorm loss model for Switzerland
 
 End-to-end catastrophe model built with [CLIMADA](https://github.com/CLIMADA-project/climada_python):
 ERA5 storm footprints from Copernicus C3S (1979–2025), LitPop exposure, Welker damage function.
