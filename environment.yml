@@ -1,0 +1,16 @@
+name: WindStormLossCHKernel
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - climada
+  - cdsapi
+  - numpy
+  - pandas
+  - scipy
+  - xarray
+  - netcdf4
+  - matplotlib
+  - cartopy
+  - geopandas
+  - ipykernel
